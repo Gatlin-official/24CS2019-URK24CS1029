@@ -7,11 +7,11 @@ Name: Gatlin A
 
 regno: URK24CS1029
 
+New update
+
 
 
 RESULT
 
 Git version control operations, including repository creation, cloning, staging, committing, pushing, branching, pull request creation, and merging, were successfully performed.
-
-
 
